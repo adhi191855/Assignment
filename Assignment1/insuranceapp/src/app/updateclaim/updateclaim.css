@@ -1,0 +1,28 @@
+body{
+    background:#fff5ee;
+}
+
+.update-box{
+    width:500px;
+    margin:auto;
+    border-radius:20px;
+}
+
+.form-control{
+    border-radius:10px;
+    border:2px solid #ff69b4;
+    padding:12px;
+}
+
+.btn-warning{
+    border-radius:10px;
+    font-size:18px;
+    padding:10px;
+  
+    border:none;
+    color:white;
+}
+
+.btn-warning:hover{
+    background:#ff1493;
+}

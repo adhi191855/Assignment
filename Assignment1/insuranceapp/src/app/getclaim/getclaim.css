@@ -1,0 +1,43 @@
+body{
+    background:lightgreen;
+}
+
+.get-box{
+    width:500px;
+    margin:auto;
+    border-radius:20px;
+    background:white;
+}
+
+h2{
+    color:#32cd32;
+    font-weight:bold;
+}
+
+.form-control{
+    border:2px solid pink;
+    border-radius:10px;
+    padding:12px;
+}
+
+.btn-success{
+    background:#32cd32;
+    border:none;
+    border-radius:10px;
+    padding:10px;
+    font-size:18px;
+}
+
+.btn-success:hover{
+    background:#ff1493;
+}
+
+.result-box{
+    background:#f0fff0;
+    padding:20px;
+    border-radius:15px;
+}
+
+.text-pink{
+    color:#ff1493;
+}

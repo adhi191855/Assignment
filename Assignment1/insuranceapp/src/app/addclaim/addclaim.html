@@ -1,0 +1,27 @@
+<div class="box">
+
+<h2>Add Claim</h2>
+
+<input type="text" #policy placeholder="Enter Policy Number">
+
+<input type="text" #amount placeholder="Enter Claim Amount">
+
+<input type="text" #status placeholder="Enter Claim Status">
+
+<button (click)="addClaim(policy.value,amount.value,status.value)">
+    Add Claim
+</button>
+
+<div *ngIf="claim">
+
+<h3>Claim Added Successfully</h3>
+
+<p>{{claim.policy_no}}</p>
+
+<p>{{claim.claim_amount}}</p>
+
+<p>{{claim.claim_status}}</p>
+
+</div>
+
+</div>

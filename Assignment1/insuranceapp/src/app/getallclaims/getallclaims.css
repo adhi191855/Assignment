@@ -1,0 +1,30 @@
+.table-box{
+    width:80%;
+    margin:auto;
+    margin-top:30px;
+}
+
+h2{
+    color:#ff1493;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+}
+
+th{
+    background:#32cd32;
+    color:white;
+    padding:15px;
+}
+
+td{
+    padding:12px;
+    text-align:center;
+}
+
+tr:nth-child(even){
+    background:#ffe6f0;
+}

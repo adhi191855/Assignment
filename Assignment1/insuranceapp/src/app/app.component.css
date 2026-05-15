@@ -1,0 +1,33 @@
+body{
+    background: pink;
+    font-family: Arial;
+}
+
+.main-container{
+    width:80%;
+    margin:auto;
+    text-align:center;
+}
+
+h1{
+    color:#ff1493;
+    margin-top:20px;
+}
+
+nav{
+    margin:20px;
+}
+
+nav a{
+    text-decoration:none;
+    padding:12px;
+    background:#32cd32;
+    color:white;
+    margin:10px;
+    border-radius:10px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    background:#ff69b4;
+}

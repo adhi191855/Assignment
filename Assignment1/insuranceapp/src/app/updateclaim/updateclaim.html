@@ -1,0 +1,60 @@
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<div class="container mt-5">
+
+    <div class="card p-4 shadow update-box">
+
+        <h2 class="text-center text-warning">
+
+            Update Claim
+
+        </h2>
+
+        <input type="text"
+               #id
+               class="form-control mt-3"
+               placeholder="Enter Claim ID">
+
+        <input type="text"
+               #policy
+               class="form-control mt-3"
+               placeholder="Enter Policy Number">
+
+        <input type="text"
+               #amount
+               class="form-control mt-3"
+               placeholder="Enter Claim Amount">
+
+        <input type="text"
+               #status
+               class="form-control mt-3"
+               placeholder="Enter Claim Status">
+
+        <button class="btn btn-warning mt-3 w-100"
+
+        (click)="updateClaim(
+
+            id.value,
+
+            policy.value,
+
+            amount.value,
+
+            status.value
+
+        )">
+
+            Update Claim
+
+        </button>
+
+        <div *ngIf="claim" class="mt-3">
+
+            <h4>Claim Updated Successfully</h4>
+
+        </div>
+
+    </div>
+
+</div>

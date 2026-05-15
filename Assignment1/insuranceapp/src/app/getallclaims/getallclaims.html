@@ -1,0 +1,25 @@
+<div class="table-box">
+
+<h2>All Claims</h2>
+
+<table>
+
+<tr>
+    <th>ID</th>
+    <th>Policy No</th>
+    <th>Amount</th>
+    <th>Status</th>
+</tr>
+
+<tr *ngFor="let claim of claims">
+
+<td>{{claim.id}}</td>
+<td>{{claim.policy_no}}</td>
+<td>{{claim.claim_amount}}</td>
+<td>{{claim.claim_status}}</td>
+
+</tr>
+
+</table>
+
+</div>
